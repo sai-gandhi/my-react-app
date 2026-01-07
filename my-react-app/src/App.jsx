@@ -8,7 +8,7 @@ function App() {
         <a className="service_name">MSR</a>
         <Link to="/about">About</Link>
         <a href="/contact">Contact</a>
-        <a href="/login">Login</a>
+        <a href="/login">LoginButton</a>
       </div>
     </>
   )
